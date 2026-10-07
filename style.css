@@ -12,6 +12,10 @@ a:hover{
     color:ghostwhite;
 }
 
+a:active{
+    color:darkred;
+}
+
 .container{
     display: flex;
     flex-direction: column;
