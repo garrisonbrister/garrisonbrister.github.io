@@ -1,85 +1,88 @@
 body {       
     font-family: "Poppins";
     background-color: #F2cfee;
-    color: #631133
+    color: #631133;
 }
 
 a{
     text-decoration: none;
     color: inherit;
 }
-.horrible-text{
-    color:purple;
-    background-color: #FBB3BB;
-    font-size: 18px;
-    text-align: center;
-    width: 20rem;
-    height: 25rem;
-    overflow: scroll;
-    padding: 8px 16px;
-    border: 10px;
-    border-style: dotted;
-    border-color: green;
-    border-radius: 100%;
-    margin: 32px;
+a:hover{
+    color:ghostwhite;
 }
-.horrible-text:hover {
-    cursor: pointer;
-    background-color:palegreen;
-    border-color:darkmagenta;
-    border-radius:  5%;
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 2rem;
 }
-.horrible-text:active {
-    cursor:crosshair;
-    background-color:blue;
-    border-color:cadetblue;
-    border-style: dashed;
-    border-radius: 20%;
-    color:cornsilk;
+
+.child{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 50%;
 }
+
+@media screen and (min-width:320px){
+    .container {
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+    .Film-Image-Home {
+        display: flex;
+        width: 100%;
+
+    }
+}
+
 
 .header-text{
     color: #631133;
-    font-size: 50px;
-    text-align: center;
-    
+    font-size: 40px;
+    display:flex;
+    justify-content: start;
+    margin-right: 40rem;
+    margin-left: 1rem;
 }
 
 .Web-Buttons{
-    background-color:#F2cfee;
     color:#631133;
     font-size: 18px;
     text-align: center;
-    width: 100%;
-    height: 2rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4rem;    
+    padding: .5rem;
 }
+
 
 .Web-Buttons:hover {
     cursor: pointer;
-    background-color: #631133;
-    color:#F2cfee;
-
 }
 
 
 .frontpage-image1{
     width: 100%;
-    height: 30rem;
 }
 
 .Hero-Statement{
-    color:#631133;
+    color:#F2cfee;
     text-align: center;
-    font-size: 25px;
+    font-size: 35px;
 }
 
 .Get-Started{
     text-align: center;
+    color:#F2cfee;
 }
 
 .Get-Started:Hover{
-    background-color: #631133;
-    color:#F2cfee;
+    cursor: pointer;
 }
 
 .TrayvionCoverPhoto{
@@ -87,42 +90,67 @@ a{
     height: 30rem;
 }
 
-.Film-Image-Home{
-    width: 100%;
-    height: 15rem; 
+
+
+.Quote{
+    text-align: center;
+    font-size: 20px;
 }
 
 .Footer-Buttons{
-    text-align: center;
+    background-color:#F2cfee;
+    color:#631133;
     font-size: 16px;
+    text-align: center;
+    width: 100%;
+    height: 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+.Page-Title{
+    font-size: 50px;
+    text-align: center;
+    margin-top: -1rem;
 }
 
 .About-Me-Type{
-    text-align: center;
-
+    text-align: left;
+    margin-top: 10rem;
 }
 
 .About-Buttons{
     text-align: center;
     font-size: 16px;
-    width: 8rem;
     height: 1.5rem;
     border: 3px;
-        border-style: solid;
-        border-color:#631133;
-        border-radius: 30%;
-    margin-left: 50rem;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.About-Buttons-Container{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 2rem;
 
 }
 
 .Copyright{
     text-align: center;
-    margin-top: -2rem;
 }
 
 .Bottom-Name{
     text-align: center;
     font-size: 30px;
+        margin-bottom: -2px;
+
 }
 
 .Artifact-Name{
@@ -154,4 +182,16 @@ a{
 
 .Image-Class{
     max-width: 45rem;
+}
+
+.hero-background{
+    background: url(./assets/2guitar_frontpage.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    padding: 10rem;
+    margin-top: -2rem;
+}
+
+.Me-Pic{
+    width: 45rem;
 }
