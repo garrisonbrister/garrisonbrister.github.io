@@ -230,7 +230,7 @@ a:active{
     margin-bottom: -48px;
 }
 
-@media screen and (min-width:480px){
+@media screen and (min-width:1200px){
     .container {
         display: flex;
         flex-direction: row;
