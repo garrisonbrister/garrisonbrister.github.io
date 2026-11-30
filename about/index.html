@@ -8,33 +8,43 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="/style.css"/>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".Web-Buttons").slideToggle());
+            $(".closex").click(() => $(".Web-Buttons").fadeOut());
+        }
+    )
+</script>
     </head>
     <body>
+    <p class="TitleName-For-Mobile"><a href="/"><b>Garrison Brister</b></a></p>
       <div class="Web-Buttons">
         <p class="header-text"><a href="/"><b>Garrison Brister</b></a></p>
-    <div class="Web-Buttons">
         <p><a href="/Brand_Identity/">Brand Identity</a></p>
-        <p><a href="/music_design/">Music Design</a></p>
+        <p><a href="/music_design/">Redesigns</a></p>
        <p><a href="/Marketing/">Marketing</a></p>
         <p><a href="/about/">About</a></p>
-    </div>
-    </div>
+     <div class="closex">&#x2715;</div>
+        </div>
+        </div>
+        <div class="hamburger">&#9776;</div>
         <p class="Page-Title"><b>About</b></p>
         <br/>
 
-    <div class="container">
-    <div class="child">
-        <img src="../assets/PicofMeAbout.png" class="Me-Pic">
+    <div class="Artifact-Container">
+    <div class="Artifact-Child">
+        <img class="Image-Class" src="../assets/PicofMeAbout.png">
     </div>
-    <div class="child">
-        <p class="About-Me-Type">Hi! I'm Garrison Brister. I am a passionate graphic designer and multimedia artist obtaining my BFA in Graphic Design at the University of Arkansas, with minors in Marketing and Art History. I currently serve as the Director of Marketing for KXUA Fayetteville, the Director of Ambassador Engagement for the UARK School of Art, and the graphic design editor for Hill Magazine. I have professional experience in art direction for advertising through an internship at Stone Ward in Little Rock.</p>
-    <div class="About-Me-Type">  
+    <div class="Artifact-Child">
+        <p class="Description-Type">Hi! I'm Garrison Brister. I am a passionate graphic designer and multimedia artist obtaining my BFA in Graphic Design at the University of Arkansas, with minors in Marketing and Art History. I currently serve as the Director of Marketing for KXUA Fayetteville, the Director of Ambassador Engagement for the UARK School of Art, and the graphic design editor for Hill Magazine. I have professional experience in art direction for advertising through an internship at Stone Ward in Little Rock.</p>
+        <div class="About-Me-Type">  
     <div class="About-Buttons">
         <p><a href=https://www.linkedin.com/in/garrison-brister-478990300 target=”_blank” rel="noopener noreferrer"><b>Linkedin</b></a><p>
         </div>
         <div class="About-Buttons">
             <p><a href="mailto:bristergarrison@gmail.com"><b>Contact Me!</b></a></p>
-
     </div>
     </div>
     </div>
@@ -45,7 +55,7 @@
     <p class="Bottom-Name"><a href="/"><b>Garrison Brister</b></a></p>
  <div class="Footer-Buttons">
         <p><a href="/Brand_Identity/">Brand Identity</a></p>
-        <p><a href="/music_design/">Music Design</a></p>
+        <p><a href="/music_design/">Redesigns</a></p>
         <p><a href="/Marketing/">Marketing</a></p>
         <p><a href="/about/">About</a></p>
         </div>
