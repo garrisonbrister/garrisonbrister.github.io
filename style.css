@@ -35,7 +35,7 @@ a:active{
 
 .header-text{
     color: #631133;
-    font-size: 30px;
+    font-size: 35px;
     display:flex;
     justify-content: start;
 }
@@ -65,7 +65,7 @@ a:active{
 
 .hamburger {
     color:#631133;
-    font-size: 35px;
+    font-size: 50px;
     text-align: right;
 }
 
@@ -74,7 +74,7 @@ a:active{
 }
 
 .closex {
-    font-size: 35px;
+    font-size: 50px;
     color:#631133;
     position: absolute;
     top: 20px;
@@ -121,7 +121,7 @@ a:active{
 .Footer-Buttons{
     background-color:#F2cfee;
     color:#631133;
-    font-size: 15px;
+    font-size: 20px;
     text-align: center;
     width: 100%;
     display: flex;
@@ -132,7 +132,7 @@ a:active{
 }
 
 .Page-Title{
-    font-size: 50px;
+    font-size: 40px;
     text-align: center;
     margin-top: -1rem;
 }
@@ -226,7 +226,7 @@ a:active{
 
 .TitleName-For-Mobile {
     text-align: left;
-    font-size: 25px;
+    font-size: 35px;
     margin-bottom: -48px;
 }
 
